@@ -1,0 +1,24 @@
+{
+  "name": "swarmdraft-hocuspocus-postgres-sync",
+  "version": "1.0.0",
+  "description": "Hocuspocus backend with Yjs and PostgreSQL",
+  "main": "src/server.ts",
+  "scripts": {
+    "start": "ts-node src/server.ts",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@hocuspocus/server": "^2.13.2",
+    "pg": "^8.11.3",
+    "yjs": "^13.6.11"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.24",
+    "@types/pg": "^8.11.2",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
